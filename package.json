@@ -1,0 +1,1 @@
+{"name":"trustlens-ai","version":"1.0.0","private":true,"type":"module","description":"Privacy-first explainable digital risk assistant","scripts":{"start":"node server.mjs","test":"node --test","check":"node --check engine.mjs && node --check server.mjs && node --check app.mjs"},"engines":{"node":">=22"}}
