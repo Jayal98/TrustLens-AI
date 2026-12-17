@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Private, explainable digital risk screening.">
+<title>TrustLens AI — Digital trust assistant</title><link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header><div class="brand"><span class="brand-mark" aria-hidden="true">✓</span><div><strong>TrustLens<span class="ai"> AI</span></strong><small>Digital trust assistant</small></div></div><span class="privacy">● Local analysis · private by default</span></header>
+<main>
+<section class="intro"><p class="eyebrow">Digital safety</p><h1>Pause. Check. Decide.</h1><p>Screen a suspicious message, job offer, link or claim before you act. Understand the warning signs, not just a score.</p></section>
+<div class="workspace">
+<section class="panel input-panel" aria-labelledby="input-title">
+<h2 id="input-title">What would you like to check?</h2>
+<div id="categories" class="categories" role="group" aria-label="Content type">
+<button type="button" data-category="message" aria-pressed="true">Message / email</button>
+<button type="button" data-category="job" aria-pressed="false">Job offer</button>
+<button type="button" data-category="link" aria-pressed="false">Website / link</button>
+<button type="button" data-category="claim" aria-pressed="false">News / claim</button>
+</div>
+<form id="input-form"><label for="message">Paste the text or link</label><textarea id="message" maxlength="6000" required placeholder="Paste a suspicious message here…"></textarea>
+<div class="under"><span>Text stays in your browser by default.</span><span id="count">0 / 6000</span></div>
+<div class="actions"><button id="analyze" class="primary" type="submit">Check for warning signs</button><button id="clear" type="button" class="quiet">Clear</button></div></form>
+<div class="examples"><span>Try a fictional example:</span><button data-example="job">Job offer</button><button data-example="message">Account alert</button><button data-example="link">Suspicious link</button><button data-example="claim">Viral claim</button></div>
+</section>
+<section class="panel results" aria-labelledby="result-title"><div class="result-head"><h2 id="result-title">Analysis</h2><button id="copy" class="quiet" type="button" hidden>Copy report</button></div>
+<div id="empty" class="empty"><div class="lens" aria-hidden="true">⌕</div><h3>Ready when you are</h3><p>Paste something you received to review potential risk signals and safe next steps.</p></div>
+<div id="report" hidden aria-live="polite"><div id="level" class="level"></div><p id="disclaimer" class="small"></p><h3>What stood out</h3><ul id="signals" class="signals"></ul><div id="links" hidden><h3>Links in the text</h3><ul id="url-list" class="signals"></ul></div><h3>What to do next</h3><ol id="checks" class="checklist"></ol><div class="ai-box"><h3>AI explanation <span class="tag">Optional</span></h3><p id="ai-status" class="small">Checking availability…</p><label for="language">Explanation language</label><select id="language"><option>English</option><option>Telugu</option><option>Spanish</option></select><label class="check"><input id="consent" type="checkbox"> Share only detected signal names and category with the AI provider. Never the original text or links.</label><button type="button" id="explain" class="secondary" disabled>Generate AI explanation</button><p id="ai-result" role="status"></p></div></div>
+<p id="feedback" role="status"></p>
+</section>
+</div>
+<footer>TrustLens does not verify external websites, identify a scammer, or guarantee content is safe. Always verify independently.</footer>
+</main>
+<script type="module" src="./app.mjs"></script>
+</body></html>
